@@ -1,0 +1,30 @@
+body{max-width:770px;margin:20px auto;padding:0 14px;font:16px/1.45 Arial,Helvetica,sans-serif;color:#161616;background:white}
+a{color:#0645ad}
+a:visited{color:#51388a}
+a:hover{color:#000c26}
+.nav,.footer{font-size:14px;text-align:center;line-height:1.8}
+.nav{border-bottom:1px solid #ccc;text-align:right;padding-bottom:8px;color:#777}
+.nav b,.name,.name:visited,h1{color:#000c26}
+.name{float:left;font-weight:bold;font-size:18px;text-decoration:none;line-height:1.4}
+.intro{text-align:center;margin:22px 0 26px}
+.intro img{display:block;margin:auto}
+h1{font-size:26px;margin:24px 0 4px;line-height:1.2}
+.intro h1{font-size:32px;margin:8px 0 5px}
+ol{padding-left:34px;color:#666;line-height:1.25}
+li{margin-bottom:10px;padding-left:3px}
+small,.footer{font-size:14px;color:#555}
+.footer{border-top:1px solid #ccc;margin-top:22px;padding:10px 0}
+.footer p{margin:2px}
+form{text-align:center;margin:22px 0;font-size:14px}
+input{font:14px Arial,sans-serif;max-width:55%}
+@media(max-width:600px){.name{float:none;display:block;margin-bottom:5px}.nav{text-align:center;font-size:14px}body{margin:12px auto;padding:0 10px}ol{padding-left:26px}}
+h2{font-size:18px;color:#000c26;margin:20px 0 7px}
+ol{margin-top:8px}
+.nav a,.nav b,.footer a{white-space:nowrap}
+@media(max-width:720px){.name{float:none;display:block}.nav{text-align:center}}
+.project-title{font-size:22px;border-top:1px solid #ccc;padding-top:12px}
+.prototype{display:block;max-width:100%;height:auto;margin:14px auto}
+.petal img{vertical-align:middle;margin-left:-12px}
+.nav{word-spacing:3px}
+.nav a,.nav b{word-spacing:normal}
+@media(max-width:420px){.nav{word-spacing:0}.petal{font-size:23px}}
