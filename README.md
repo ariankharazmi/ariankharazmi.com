@@ -6,7 +6,6 @@
 
 - [Vision Aries](https://ariankharazmi.com/vision-aries.html) is the wearable computer my team built for our University of Cincinnati capstone.
 - [Curiosity](https://ariankharazmi.com/curiosity-14.html) follows my language model experiments from the fourteenth attempt to the [Curiosity-16 preprint](https://doi.org/10.5281/zenodo.17871084).
-- [Breadcrumb](https://ariankharazmi.com/breadcrumb.html) helps food pantries share updates during internet outages.
 - [Mixable](https://ariankharazmi.com/mixable.html) turns a personal music library into a continuous DJ set.
 
 ## Run locally
